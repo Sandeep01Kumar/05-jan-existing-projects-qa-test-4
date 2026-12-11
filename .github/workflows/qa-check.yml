@@ -1,0 +1,7 @@
+name: QA Status Check
+on: [pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
